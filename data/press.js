@@ -1,0 +1,57 @@
+/* ---------------------------------------------------------------
+   PRESS APPEARANCES / APARICIONES EN PRENSA
+   kind: "press"     — written coverage and interviews
+         "broadcast" — television, radio and video
+         "opinion"   — opinion columns you have written or co-written
+   --------------------------------------------------------------- */
+
+const PRESS = [
+  { year: 2025, kind: "press", outlet: "El Destape", title: "Se duplicó la mortalidad asociada con el aumento de las temperaturas", url: "https://www.eldestapeweb.com/sociedad/ciencia/se-duplico-la-mortalidad-asociada-con-el-aumento-de-las-temperaturas-20251031152442" },
+  { year: 2025, kind: "broadcast", outlet: "RTVE — Hora América", title: "En 20 años se duplica la mortalidad por calor en América Latina", url: "https://www.rtve.es/play/audios/hora-america/mortalidad-calor-america/16833013/" },
+  { year: 2025, kind: "press", outlet: "Ladera Sur", title: "Mortalidad relacionada con el calor aumentó 103% en América Latina y el Caribe", url: "https://laderasur.com/articulo/mortalidad-relacionada-con-el-calor-aumento-103-en-america-latina-y-el-caribe/" },
+  { year: 2025, kind: "press", outlet: "El Extremo Sur", title: "El calor duplica la mortalidad en América Latina y el Caribe", url: "https://www.elextremosur.com/nota/56027-el-calor-duplica-la-mortalidad-en-america-latina-y-el-caribe/" },
+  { year: 2025, kind: "press", outlet: "Infobae", title: "Cambio climático: cómo tienen que prepararse las ciudades de América Latina ante lluvias intensas más frecuentes", url: "https://www.infobae.com/america/medio-ambiente/2025/03/15/cambio-climatico-como-tienen-que-prepararse-las-ciudades-de-america-latina-ante-lluvias-intensas-mas-frecuentes/" },
+  { year: 2025, kind: "press", outlet: "Universidad Autónoma de Chile", title: "Libro de salud planetaria se internacionaliza con traducciones al inglés y portugués", url: "https://www.uautonoma.cl/noticias/libro-de-salud-planetaria-del-centro-de-comunicacion-de-las-ciencias-se-internacionaliza-con-traducciones-al-ingles-y-portugues/" },
+
+  { year: 2024, kind: "press", outlet: "Infobae", title: "Por el cambio climático, este año hubo más eventos meteorológicos extremos y advierten que podrían agravarse en 2025", url: "https://www.infobae.com/america/medio-ambiente/2024/12/30/por-el-cambio-climatico-este-ano-hubo-mas-eventos-meteorologicos-extremos-y-advierten-que-podrian-agravarse-en-2025/" },
+  { year: 2024, kind: "broadcast", outlet: "Radio Infinita", title: "Investigadora Yasna Palmeiro advierte que el riesgo de incendio ha aumentado de manera importante en Latinoamérica y Chile", url: "https://www.infinita.cl/entrevistas/2024/12/26/investigadora-yasna-palmeiro-advierte-que-tanto-en-latinoamerica-como-en-chile-el-riesgo-de-incendio-ha-aumentado-de-manera-importante.html" },
+  { year: 2024, kind: "broadcast", outlet: "CNN Chile — Futuro 360", title: "Los desafíos de la creciente crisis climática (capítulo 277)", url: "https://youtu.be/Q2C5V3qxvjA?t=528" },
+  { year: 2024, kind: "broadcast", outlet: "CNN Chile — CNN Tiempo", title: "Las olas de calor pueden convertirse en un problema de salud pública", url: "https://www.youtube.com/watch?v=HmqfP1sjHKU&t=74s" },
+  { year: 2024, kind: "broadcast", outlet: "TVN Chile — 24 Horas", title: "Cambio climático impacta la salud de los chilenos, según estudio: “Es un problema real”", url: "https://www.youtube.com/watch?v=RrE6peDm2og" },
+  { year: 2024, kind: "broadcast", outlet: "Cooperativa Ciencia", title: "Estudio chileno reveló cifras de muertes asociadas al calor", url: "https://www.youtube.com/watch?v=WySvT-lKXvA" },
+  { year: 2024, kind: "broadcast", outlet: "PaísLobo Prensa", title: "Impacto del cambio climático en la salud pública", url: "https://www.youtube.com/watch?v=U3SYQcqIEOk" },
+  { year: 2024, kind: "broadcast", outlet: "ANIS — XIX Congreso", title: "Yasna Palmeiro en el XIX Congreso de la Asociación Nacional de Informadores de la Salud", url: "https://www.youtube.com/watch?v=kxt2yPXNCnY" },
+  { year: 2024, kind: "broadcast", outlet: "Radio Infinita", title: "“Las olas de calor serán cada vez más frecuentes y cada vez más severas”", url: "https://www.infinita.cl/entrevistas/2024/01/19/yasna-palmeiro-ola-de-calor.html" },
+  { year: 2024, kind: "broadcast", outlet: "Radio Pauta", title: "Los efectos del cambio climático en Chile", url: "https://www.pauta.cl/ciudad/programa-ciudad-pauta/2024/01/19/los-efectos-del-cambio-climatico-en-chile.html" },
+  { year: 2024, kind: "press", outlet: "La Nación (Argentina)", title: "Qué alertas despierta sobre el cambio climático en la Argentina un informe internacional", url: "https://www.lanacion.com.ar/sociedad/salud-y-economia-que-alertas-despierta-sobre-el-cambio-climatico-en-la-argentina-un-informe-nid27042024/" },
+  { year: 2024, kind: "press", outlet: "Biblioteca del Congreso Nacional de Chile", title: "Conversatorio revisó los resultados del reporte Lancet Countdown sobre salud y cambio climático", url: "https://www.bcn.cl/observatorio/asiapacifico/noticias/conversatorio-reporte-lancet-countdown-2024" },
+  { year: 2024, kind: "press", outlet: "Ciencia & Salud", title: "Cambio climático y salud pública: una prioridad mundial… ¿y nacional?", url: "https://cienciaysalud.cl/2024/06/25/cambio-climatico-y-salud-publica-una-prioridad-mundial-y-nacional/" },
+  { year: 2024, kind: "press", outlet: "Universidad Autónoma de Chile", title: "¿Por qué el cambio climático es un desafío y una oportunidad para la salud pública?", url: "https://www.uautonoma.cl/noticias/por-que-el-cambio-climatico-es-un-desafio-y-oportunidad-para-la-salud-publica/" },
+  { year: 2024, kind: "press", outlet: "Universidad Autónoma de Chile", title: "Cambio climático, salud y sostenibilidad", url: "https://www.uautonoma.cl/noticias/cambio-climatico-salud-y-sostenibilidad/" },
+  { year: 2024, kind: "press", outlet: "De Habla Hispana", title: "Latin America will suffer these heat waves for years", url: "https://dehablahispana.com/calor-latinoamerica-fenomeno/" },
+  { year: 2024, kind: "press", outlet: "Crónica Digital", title: "Investigadora chilena advierte sobre la letalidad del calor intenso", url: "https://portal.nexnews.cl/showN?valor=qd3yu" },
+
+  { year: 2023, kind: "opinion", outlet: "La Tercera", title: "La inacción climática está costando vidas", url: "https://www.latercera.com/opinion/noticia/columna-de-ivan-suazo-y-yasna-palmeiro-la-inaccion-climatica-esta-costando-vidas/GLXT4H6VPBANLOAPVZBLZEPGDI/" },
+  { year: 2023, kind: "opinion", outlet: "País Circular", title: "Salud y cambio climático: ¿es la COP28 una real oportunidad para avanzar?", url: "https://www.paiscircular.cl/opinion/salud-y-cambio-climatico-es-la-cop28-una-real-oportunidad-para-avanzar/" },
+  { year: 2023, kind: "press", outlet: "El País", title: "De la bufanda al pantalón corto: Sudamérica experimenta récords de altas temperaturas en pleno invierno", url: "https://elpais.com/sociedad/2023-08-09/de-la-bufanda-al-pantalon-corto-sudamerica-experimenta-records-de-altas-temperaturas-en-pleno-invierno.html" },
+  { year: 2023, kind: "press", outlet: "Telemundo", title: "Por qué el invierno en Suramérica se siente como verano y qué consecuencias tendrá", url: "https://www.telemundo.com/noticias/noticias-telemundo/internacional/ola-de-calor-calentamiento-global-america-del-sur-rcna99980" },
+  { year: 2023, kind: "press", outlet: "Dialogue Earth", title: "Cuatro consecuencias del cambio climático para la salud en Sudamérica", url: "https://dialogue.earth/es/clima/364607cambio-climatico-salud-america-del-sur/" },
+  { year: 2023, kind: "press", outlet: "Deutsche Welle", title: "Las voces de los defensores del planeta en América Latina", url: "https://www.dw.com/es/las-voces-de-los-defensores-del-planeta-en-am%C3%A9rica-latina/a-67589548" },
+  { year: 2023, kind: "press", outlet: "Deutsche Welle", title: "El cambio climático pone en jaque la ruta del Canal de Panamá", url: "https://www.dw.com/es/el-cambio-clim%C3%A1tico-pone-en-jaque-ruta-del-canal-de-panam%C3%A1/a-66603003" },
+  { year: 2023, kind: "press", outlet: "El Mostrador", title: "Ola de calor “invernal” en el Cono Sur", url: "https://www.elmostrador.cl/agenda-pais/agenda-sustentable/2023/08/07/ola-de-calor-invernal-en-el-cono-sur/" },
+  { year: 2023, kind: "press", outlet: "T13", title: "Olas de calor y su ardiente pronóstico para Latinoamérica", url: "https://www.t13.cl/noticia/mundo/olas-calor-su-ardiente-pronostico-para-latinoamerica-18-7-2023" },
+  { year: 2023, kind: "press", outlet: "El Nacional (Paraguay)", title: "Olas de calor y su ardiente pronóstico para Latinoamérica", url: "https://elnacional.com.py/mundo/olas-calor-su-ardiente-pronostico-latinoamerica-n51176" },
+  { year: 2023, kind: "press", outlet: "El Deber (Bolivia)", title: "Olas de calor y su ardiente pronóstico para Latinoamérica", url: "https://eldeber.com.bo/dw/olas-de-calor-y-su-ardiente-pronostico-para-latinoamerica_332773" },
+  { year: 2023, kind: "press", outlet: "CDN (República Dominicana)", title: "Olas de calor, calentamiento global y su ardiente pronóstico para Latinoamérica", url: "https://cdn.com.do/clima/olas-de-calor-y-su-ardiente-pronostico-para-latinoamerica/" },
+  { year: 2023, kind: "press", outlet: "Rosario3", title: "Advierten que la ola de calor extremo del hemisferio norte podría replicarse en Latinoamérica", url: "https://www.rosario3.com/informaciongeneral/Mientras-sigue-la-ola-de-calor-extremo-en-el-hemisferio-norte-advierten-que-la-situacion-podria-replicarse-en-Latinoamerica-20230721-0036.html" },
+  { year: 2023, kind: "broadcast", outlet: "Canal 44 — Diálogos NCC", title: "Olas de calor: una alerta ante la crisis climática", url: "https://www.youtube.com/watch?v=yg2oUCg52pc&t=2504s" },
+
+  { year: 2022, kind: "press", outlet: "Universidad de Chile", title: "Cambio climático y el acceso al agua desde una perspectiva global", url: "https://uchile.cl/noticias/184823/cambio-climatico-y-el--acceso-al-agua-desde-una-perspectiva-global" },
+
+  { year: 2021, kind: "broadcast", outlet: "TVN Chile — 24 Horas", title: "“Tenemos que incorporar nuevas visiones en la planificación urbana”", url: "https://www.youtube.com/watch?v=CyO_QO9rY0I" },
+  { year: 2021, kind: "press", outlet: "País Circular", title: "Chile arroja números rojos en informe global sobre los efectos del cambio climático en la salud", url: "https://www.paiscircular.cl/ciudad/chile-arroja-numeros-rojos-en-informe-global-sobre-los-efectos-del-cambio-climatico-en-la-salud/" },
+
+  { year: 2019, kind: "broadcast", outlet: "T13 Tarde", title: "La temperatura sube 0,46 °C en cinco años", url: "https://www.litoralpress.cl/sitio/RadioTV_Detalles.cshtml?LPKey=N6MZ5V3PBBPD56LHOKCW6LKO4SHUIGPVDCCGDR74KFEWRNNWYZAQ" },
+  { year: 2019, kind: "press", outlet: "País Circular", title: "Informe internacional sobre los efectos del cambio climático en la salud alerta sobre olas de calor, incendios forestales y contaminación del aire en Chile", url: "https://www.paiscircular.cl/ciudad/informe-internacional-sobre-los-efectos-del-cambio-climatico-en-la-salud-alerta-sobre-las-olas-de-calor-incendios-forestales-y-contaminacion-del-aire-en-chile/" },
+  { year: 2019, kind: "press", outlet: "Universidad de los Andes", title: "Cambio climático: “Debemos proteger la vida de quienes están por nacer y trabajar para que vivan en un mundo mejor”", url: "https://www.uandes.cl/noticias/cambio-climatico-debemos-proteger-la-vida-de-quienes-estan-por-nacer-y-trabajar-para-que-vivan-en-un-mundo-mejor/" }
+];
