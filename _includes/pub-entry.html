@@ -1,0 +1,12 @@
+{%- assign p = include.p -%}
+{%- assign p_title = p.title[lang] | default: p.title.en | default: p.title -%}
+{%- assign p_venue = p.venue[lang] | default: p.venue.en | default: p.venue -%}
+{%- assign type_key = "type." | append: p.type -%}
+<li class="entry" data-type="{{ p.type }}">
+  <div class="entry-year">{{ p.year }}</div>
+  <div>
+    <p class="entry-title">{% if p.url and p.url != "" %}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p_title | escape }}</a>{% else %}{{ p_title | escape }}{% endif %}</p>
+    <p class="entry-authors">{{ p.authors | escape | replace: "Palmeiro-Silva, Y.", "<strong>Palmeiro-Silva, Y.</strong>" | replace: "Palmeiro Silva, Y.", "<strong>Palmeiro Silva, Y.</strong>" | replace: "Palmeiro, Y.", "<strong>Palmeiro, Y.</strong>" }}</p>
+    <p class="entry-meta">{{ p_venue | escape }}{% if p.corresponding %} | {{ t["meta.corresponding"] }}{% endif %} <span class="tag">{{ t[type_key] }}</span></p>
+  </div>
+</li>

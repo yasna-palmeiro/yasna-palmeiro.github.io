@@ -1,0 +1,21 @@
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow">{{ t["sec.talks"] }}</p>
+      <h2>{{ t["h2.talks"] }}</h2>
+      <p class="lede">{{ t["lede.talks"] }}</p>
+
+      <div class="filters" data-filter-group="kind" data-list="talk-list" style="margin-top:2rem">
+        <button type="button" class="filter-btn" data-value="all" aria-pressed="true">{{ t["filter.all"] }}</button>
+        <button type="button" class="filter-btn" data-value="invited" aria-pressed="false">{{ t["filter.invited"] }}</button>
+        <button type="button" class="filter-btn" data-value="conference" aria-pressed="false">{{ t["filter.conferences"] }}</button>
+        <input class="search-field" type="search" placeholder="{{ t['search.talks'] }}" aria-label="{{ t['search.talks'] }}">
+      </div>
+      <p class="result-count" id="talk-list-count" data-template="{{ t['count.talks'] }}"></p>
+      <ul class="entry-list" id="talk-list">
+        {%- for tk in site.data.talks %}
+        {% include talk-entry.html tk=tk %}
+        {%- endfor %}
+      </ul>
+      <p class="entry-meta" id="talk-list-empty" hidden>{{ t["empty.talks"] }}</p>
+    </div>
+  </section>

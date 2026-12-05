@@ -1,0 +1,30 @@
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow">{{ t["sec.press"] }}</p>
+      <h2>{{ t["h2.press"] }}</h2>
+      <p class="lede">{{ t["lede.press"] }}</p>
+
+      <div class="filters" data-filter-group="kind" data-list="press-list" style="margin-top:2rem">
+        <button type="button" class="filter-btn" data-value="all" aria-pressed="true">{{ t["filter.all"] }}</button>
+        <button type="button" class="filter-btn" data-value="press" aria-pressed="false">{{ t["filter.pressWritten"] }}</button>
+        <button type="button" class="filter-btn" data-value="broadcast" aria-pressed="false">{{ t["filter.broadcast"] }}</button>
+        <button type="button" class="filter-btn" data-value="opinion" aria-pressed="false">{{ t["filter.opinion"] }}</button>
+        <input class="search-field" type="search" placeholder="{{ t['search.press'] }}" aria-label="{{ t['search.press'] }}">
+      </div>
+      <p class="result-count" id="press-list-count" data-template="{{ t['count.press'] }}"></p>
+      <ul class="entry-list" id="press-list">
+        {%- for a in site.data.press %}
+        {%- assign a_title = a.title[lang] | default: a.title.en | default: a.title %}
+        {%- assign a_outlet = a.outlet[lang] | default: a.outlet.en | default: a.outlet %}
+        <li class="entry" data-kind="{{ a.kind }}">
+          <div class="entry-year">{{ a.year }}</div>
+          <div>
+            <p class="entry-title">{% if a.url and a.url != "" %}<a href="{{ a.url }}" target="_blank" rel="noopener">{{ a_title | escape }}</a>{% else %}{{ a_title | escape }}{% endif %}</p>
+            <p class="entry-meta">{{ a_outlet | escape }}{% if a.kind == "broadcast" %} <span class="tag">{{ t["filter.broadcast"] }}</span>{% elsif a.kind == "opinion" %} <span class="tag">{{ t["filter.opinion"] }}</span>{% endif %}</p>
+          </div>
+        </li>
+        {%- endfor %}
+      </ul>
+      <p class="entry-meta" id="press-list-empty" hidden>{{ t["empty.press"] }}</p>
+    </div>
+  </section>

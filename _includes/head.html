@@ -1,0 +1,42 @@
+{%- assign title_key = "page." | append: page.ref | append: ".title" -%}
+{%- assign desc_key = "page." | append: page.ref | append: ".desc" -%}
+{%- assign en_url = page.url | remove_first: "/es" -%}
+{%- if en_url == "" -%}{%- assign en_url = "/" -%}{%- endif -%}
+{%- if en_url == "/" -%}{%- assign es_url = "/es/" -%}{%- else -%}{%- assign es_url = "/es" | append: en_url -%}{%- endif -%}
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ t[title_key] }}</title>
+<meta name="description" content="{{ t[desc_key] | escape }}">
+<meta property="og:title" content="{{ t[title_key] | escape }}">
+<meta property="og:description" content="{{ t[desc_key] | escape }}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+<meta property="og:image" content="{{ site.url }}/assets/img/portrait.jpg">
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<link rel="alternate" hreflang="en" href="{{ site.url }}{{ en_url }}">
+<link rel="alternate" hreflang="es" href="{{ site.url }}{{ es_url }}">
+<link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ en_url }}">
+{%- if lang == "en" %}
+<script>
+/* Old links (?lang=es) and Spanish-language browsers go to the Spanish version,
+   unless the visitor chose English with the EN/ES switch. */
+(function () {
+  try {
+    var q = new URLSearchParams(location.search).get("lang");
+    var pref = localStorage.getItem("lang");
+    var sameSite = document.referrer.indexOf(location.host) !== -1;
+    var browserEs = (navigator.language || "").slice(0, 2).toLowerCase() === "es";
+    if (q === "es" || (!q && !pref && !sameSite && browserEs)) {
+      location.replace("{{ es_url }}" + location.hash);
+    }
+  } catch (e) {}
+})();
+</script>
+{%- endif %}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..700,0..100,0..1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>

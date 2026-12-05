@@ -1,0 +1,13 @@
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <p style="margin:0 0 .4rem">{{ t["footer.tagline"] }}</p>
+      <p style="margin:0">ORCID <a href="{{ P.orcidUrl }}" target="_blank" rel="noopener">{{ P.orcid }}</a> | <a href="mailto:ypalmeiro@uc.cl">ypalmeiro@uc.cl</a></p>
+    </div>
+    <div class="footer-links" id="profile-links">
+      {%- for l in P.links %}{% unless l.url contains "REPLACE_ME" %}
+      <a href="{{ l.url }}"{% unless l.url contains "mailto:" %} target="_blank" rel="noopener"{% endunless %}>{{ l.label }}</a>
+      {%- endunless %}{% endfor %}
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,99 @@
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow">{{ t["sec.about"] }}</p>
+      <h2>{{ t["h2.about"] }}</h2>
+      <div class="narrow" id="bio">
+        {%- assign bio = P.bio[lang] | default: P.bio.en | default: P.bio %}
+        {%- for para in bio %}
+        <p>{{ para | escape }}</p>
+        {%- endfor %}
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-solid" href="/{{ P.cvUrl }}">{{ t["cta.cv"] }}</a>
+        <a class="btn" href="{{ P.orcidUrl }}" target="_blank" rel="noopener">{{ t["cta.orcid"] }}</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow">{{ t["sec.education"] }}</p>
+      <dl class="stack" id="education">
+        {%- for e in P.education %}
+        {%- assign e_detail = e.detail[lang] | default: e.detail.en | default: e.detail %}
+        <div class="stack-item">
+          <dt>{{ e.years[lang] | default: e.years.en | default: e.years | escape }}</dt>
+          <dd><strong>{{ e.degree[lang] | default: e.degree.en | default: e.degree | escape }}</strong><span>{{ e.org[lang] | default: e.org.en | default: e.org | escape }}{% if e_detail and e_detail != "" %} — {{ e_detail | escape }}{% endif %}</span></dd>
+        </div>
+        {%- endfor %}
+      </dl>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow">{{ t["sec.awards"] }}</p>
+      <ul class="entry-list" id="awards">
+        {%- for a in P.awards %}
+        {%- assign a_detail = a.detail[lang] | default: a.detail.en | default: a.detail %}
+        {%- assign a_org = a.org[lang] | default: a.org.en | default: a.org %}
+        <li class="entry">
+          <div class="entry-year">{{ a.year }}</div>
+          <div>
+            <p class="entry-title">{{ a.title[lang] | default: a.title.en | default: a.title | escape }}</p>
+            <p class="entry-meta">{{ a_org | escape }}{% if a_detail and a_detail != "" %}{% if a_org and a_org != "" %} | {% endif %}{{ a_detail | escape }}{% endif %}</p>
+          </div>
+        </li>
+        {%- endfor %}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow">{{ t["sec.teaching"] }}</p>
+      <ul id="teaching" class="narrow">
+        {%- assign items = P.teaching[lang] | default: P.teaching.en | default: P.teaching %}
+        {%- for line in items %}
+        <li>{{ line | escape }}</li>
+        {%- endfor %}
+      </ul>
+      <p class="eyebrow" style="margin-top:2rem">{{ t["sec.supervision"] }}</p>
+      <ul id="supervision" class="narrow">
+        {%- assign items = P.supervision[lang] | default: P.supervision.en | default: P.supervision %}
+        {%- for line in items %}
+        <li>{{ line | escape }}</li>
+        {%- endfor %}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow">{{ t["sec.peerReview"] }}</p>
+      <p class="narrow" id="peer-review">{{ P.peerReview[lang] | default: P.peerReview.en | default: P.peerReview | escape }}</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow">{{ t["sec.memberships"] }}</p>
+      <dl class="stack" id="memberships">
+        {%- for m in P.memberships %}
+        <div class="stack-item">
+          <dt>{{ m.years[lang] | default: m.years.en | default: m.years | escape }}</dt>
+          <dd>{{ m.text[lang] | default: m.text.en | default: m.text | escape }}</dd>
+        </div>
+        {%- endfor %}
+      </dl>
+      <p class="eyebrow" style="margin-top:2.4rem">{{ t["sec.languages"] }}</p>
+      <dl class="stack" id="languages">
+        {%- for l in P.languages %}
+        <div class="stack-item">
+          <dt>{{ l.name[lang] | default: l.name.en | default: l.name | escape }}</dt>
+          <dd>{{ l.level[lang] | default: l.level.en | default: l.level | escape }}</dd>
+        </div>
+        {%- endfor %}
+      </dl>
+    </div>
+  </section>

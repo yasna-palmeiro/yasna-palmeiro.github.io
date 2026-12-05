@@ -1,0 +1,4 @@
+{%- assign lang = page.lang | default: site.default_lang -%}
+{%- assign t = site.data.i18n[lang] -%}
+{%- assign P = site.data.profile -%}
+{%- if lang == "es" -%}{%- assign base = "/es" -%}{%- else -%}{%- assign base = "" -%}{%- endif -%}

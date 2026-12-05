@@ -1,0 +1,24 @@
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow">{{ t["sec.publications"] }}</p>
+      <h2>{{ t["h2.publications"] }}</h2>
+      <p class="lede">{{ t["lede.publications"] }}</p>
+
+      <div class="filters" data-filter-group="type" data-list="publication-list" style="margin-top:2rem">
+        <button type="button" class="filter-btn" data-value="all" aria-pressed="true">{{ t["filter.all"] }}</button>
+        <button type="button" class="filter-btn" data-value="article" aria-pressed="false">{{ t["filter.articles"] }}</button>
+        <button type="button" class="filter-btn" data-value="chapter" aria-pressed="false">{{ t["filter.chapters"] }}</button>
+        <button type="button" class="filter-btn" data-value="book" aria-pressed="false">{{ t["filter.books"] }}</button>
+        <button type="button" class="filter-btn" data-value="report" aria-pressed="false">{{ t["filter.reports"] }}</button>
+        <button type="button" class="filter-btn" data-value="brief" aria-pressed="false">{{ t["filter.briefs"] }}</button>
+        <input class="search-field" type="search" placeholder="{{ t['search.publications'] }}" aria-label="{{ t['search.publications'] }}">
+      </div>
+      <p class="result-count" id="publication-list-count" data-template="{{ t['count.publications'] }}"></p>
+      <ul class="entry-list" id="publication-list">
+        {%- for p in site.data.publications %}
+        {% include pub-entry.html p=p %}
+        {%- endfor %}
+      </ul>
+      <p class="entry-meta" id="publication-list-empty" hidden>{{ t["empty.publications"] }}</p>
+    </div>
+  </section>

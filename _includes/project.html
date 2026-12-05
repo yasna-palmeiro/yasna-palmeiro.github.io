@@ -1,0 +1,16 @@
+{%- assign pr = include.pr -%}
+{%- assign pr_years = pr.years[lang] | default: pr.years.en | default: pr.years -%}
+{%- assign pr_role = pr.role[lang] | default: pr.role.en | default: pr.role -%}
+{%- assign pr_title = pr.title[lang] | default: pr.title.en | default: pr.title -%}
+{%- assign pr_funder = pr.funder[lang] | default: pr.funder.en | default: pr.funder -%}
+{%- assign pr_summary = pr.summary[lang] | default: pr.summary.en | default: pr.summary -%}
+<article class="project{% if pr.current %} is-current{% endif %}">
+  <p class="project-role">{{ pr_years | escape }}{% if pr_role and pr_role != "" %} | {{ pr_role | escape }}{% endif %}</p>
+  <h3>{{ pr_title | escape }}</h3>
+  {%- if pr_funder and pr_funder != "" %}
+  <p class="project-funder">{{ pr_funder | escape }}</p>
+  {%- endif %}
+  {%- if pr_summary and pr_summary != "" %}
+  <p class="project-summary">{{ pr_summary | escape }}</p>
+  {%- endif %}
+</article>

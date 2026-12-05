@@ -1,0 +1,18 @@
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="{{ base }}/"><span class="brand-mark" aria-hidden="true"></span>{{ P.name }}</a>
+    <div class="header-tools">
+      <nav class="site-nav" aria-label="{{ t['nav.label'] }}">
+        {%- for ref in site.nav %}
+        {%- assign nav_key = "nav." | append: ref %}
+        {%- if ref == "home" %}{% assign href = base | append: "/" %}{% else %}{% assign href = base | append: "/" | append: ref | append: ".html" %}{% endif %}
+        <a href="{{ href }}"{% if page.ref == ref %} aria-current="page"{% endif %}>{{ t[nav_key] }}</a>
+        {%- endfor %}
+      </nav>
+      <div id="lang-switch" role="group" aria-label="{{ t['lang.label'] }}">
+        <a class="lang-btn" href="{{ en_url }}" hreflang="en" lang="en" title="English" data-lang="en"{% if lang == "en" %} aria-current="true"{% endif %}>EN</a>
+        <a class="lang-btn" href="{{ es_url }}" hreflang="es" lang="es" title="Español" data-lang="es"{% if lang == "es" %} aria-current="true"{% endif %}>ES</a>
+      </div>
+    </div>
+  </div>
+</header>

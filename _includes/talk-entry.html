@@ -1,0 +1,12 @@
+{%- assign tk = include.tk -%}
+{%- assign tk_title = tk.title[lang] | default: tk.title.en | default: tk.title -%}
+{%- assign tk_event = tk.event[lang] | default: tk.event.en | default: tk.event -%}
+{%- assign format_key = "format." | append: tk.format -%}
+{%- assign tk_format = t[format_key] | default: tk.format -%}
+<li class="entry" data-kind="{{ tk.kind }}">
+  <div class="entry-year">{{ tk.date | default: tk.year }}</div>
+  <div>
+    <p class="entry-title">{% if tk.url and tk.url != "" %}<a href="{{ tk.url }}" target="_blank" rel="noopener">{{ tk_title | escape }}</a>{% else %}{{ tk_title | escape }}{% endif %}</p>
+    <p class="entry-meta">{{ tk_event | escape }}{% if tk_format and tk_format != "" %} | {{ tk_format | escape }}{% endif %}</p>
+  </div>
+</li>

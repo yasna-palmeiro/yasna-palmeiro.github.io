@@ -1,0 +1,79 @@
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <div class="thermal-rule" aria-hidden="true"></div>
+          <h1>{{ P.name }}</h1>
+          <p class="credentials">{{ P.credentials[lang] | default: P.credentials.en | default: P.credentials }}</p>
+          <div id="bio">
+            {%- assign bio = P.bio[lang] | default: P.bio.en | default: P.bio %}
+            {%- for para in bio %}
+            <p>{{ para | escape }}</p>
+            {%- endfor %}
+          </div>
+          <div class="cta-row">
+            <a class="btn btn-solid" href="{{ base }}/publications.html">{{ t["cta.publications"] }}</a>
+            <a class="btn" href="{{ base }}/research.html">{{ t["cta.research"] }}</a>
+            <a class="btn" href="mailto:ypalmeiro@uc.cl">{{ t["cta.contact"] }}</a>
+          </div>
+        </div>
+        <div>
+          <img class="portrait" src="/assets/img/portrait.jpg" alt="{{ P.name }}">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow">{{ t["sec.positions"] }}</p>
+      <dl class="stack" id="positions">
+        {%- for pos in P.positions %}
+        <div class="stack-item">
+          <dt>{{ pos.place[lang] | default: pos.place.en | default: pos.place | escape }}</dt>
+          <dd><strong>{{ pos.role[lang] | default: pos.role.en | default: pos.role | escape }}</strong><span>{{ pos.org[lang] | default: pos.org.en | default: pos.org | escape }}</span></dd>
+        </div>
+        {%- endfor %}
+      </dl>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow">{{ t["sec.working"] }}</p>
+      <div id="current-projects">
+        {%- for pr in site.data.projects %}{% if pr.current %}
+        {% include project.html pr=pr %}
+        {%- endif %}{% endfor %}
+      </div>
+      <p><a href="{{ base }}/research.html">{{ t["link.allProjects"] }}</a></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow">{{ t["sec.selectedPubs"] }}</p>
+      <ul class="entry-list" id="featured-publications">
+        {%- assign shown = 0 %}
+        {%- for p in site.data.publications %}
+        {%- if p.featured and shown < 5 %}
+        {% include pub-entry.html p=p %}
+        {%- assign shown = shown | plus: 1 %}
+        {%- endif %}
+        {%- endfor %}
+      </ul>
+      <p style="margin-top:1.4rem"><a href="{{ base }}/publications.html">{{ t["link.fullPubs"] }}</a></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow">{{ t["sec.recentTalks"] }}</p>
+      <ul class="entry-list" id="recent-talks">
+        {%- for tk in site.data.talks limit: 6 %}
+        {% include talk-entry.html tk=tk %}
+        {%- endfor %}
+      </ul>
+      <p style="margin-top:1.4rem"><a href="{{ base }}/talks.html">{{ t["link.allTalks"] }}</a></p>
+    </div>
+  </section>

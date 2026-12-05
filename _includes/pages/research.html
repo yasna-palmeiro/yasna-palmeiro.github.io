@@ -1,0 +1,41 @@
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow">{{ t["sec.research"] }}</p>
+      <h2>{{ t["h2.research"] }}</h2>
+      <p class="lede">{{ t["lede.research"] }}</p>
+      <div class="card-grid" id="research-areas" style="margin-top:2rem">
+        {%- for a in P.researchAreas %}
+        {%- assign kws = a.keywords[lang] | default: a.keywords.en | default: a.keywords %}
+        <article class="card">
+          <h3>{{ a.title[lang] | default: a.title.en | default: a.title | escape }}</h3>
+          <p>{{ a.summary[lang] | default: a.summary.en | default: a.summary | escape }}</p>
+          {%- if kws and kws.size > 0 %}
+          <div class="keywords">{% for k in kws %}<span class="tag">{{ k | escape }}</span>{% endfor %}</div>
+          {%- endif %}
+        </article>
+        {%- endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow">{{ t["sec.currentProjects"] }}</p>
+      <div id="current-projects">
+        {%- for pr in site.data.projects %}{% if pr.current %}
+        {% include project.html pr=pr %}
+        {%- endif %}{% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow">{{ t["sec.pastProjects"] }}</p>
+      <div id="past-projects">
+        {%- for pr in site.data.projects %}{% unless pr.current %}
+        {% include project.html pr=pr %}
+        {%- endunless %}{% endfor %}
+      </div>
+    </div>
+  </section>

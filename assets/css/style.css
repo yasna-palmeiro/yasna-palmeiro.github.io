@@ -257,3 +257,10 @@ ul.narrow li::marker { color: var(--accent); }
 @media (max-width: 700px) {
   .site-header .wrap { padding-block: .6rem; }
 }
+
+/* ---------- Jekyll version: language links and filtering ---------- */
+a.lang-btn { text-decoration: none; display: inline-block; line-height: normal; }
+.lang-btn[aria-current="true"] {
+  color: var(--paper); background: var(--navy); border-color: var(--navy);
+}
+.entry[hidden], .entry-meta[hidden] { display: none; }

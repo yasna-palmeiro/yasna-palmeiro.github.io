@@ -1,0 +1,39 @@
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow">{{ t["sec.watch"] }}</p>
+      <h2>{{ t["h2.watch"] }}</h2>
+      <div class="video-grid" id="video-grid" style="margin-top:1.8rem">
+        {%- for m in site.data.media %}{% if m.type == "video" %}
+        {%- assign yt = "" %}
+        {%- if m.url contains "youtu.be/" %}{% assign yt = m.url | split: "youtu.be/" | last | split: "?" | first %}
+        {%- elsif m.url contains "v=" %}{% assign yt = m.url | split: "v=" | last | split: "&" | first %}
+        {%- elsif m.url contains "embed/" %}{% assign yt = m.url | split: "embed/" | last | split: "?" | first %}{% endif %}
+        <a class="video-card" href="{{ m.url }}" target="_blank" rel="noopener">
+          {%- if yt != "" %}<img src="https://i.ytimg.com/vi/{{ yt }}/hqdefault.jpg" alt="" loading="lazy">{% endif %}
+          <h3>{{ m.title[lang] | default: m.title.en | default: m.title | escape }}</h3>
+          <p>{{ m.outlet[lang] | default: m.outlet.en | default: m.outlet | escape }}</p>
+        </a>
+        {%- endif %}{% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow">{{ t["sec.writing"] }}</p>
+      <ul class="entry-list" id="writing-list">
+        {%- for m in site.data.media %}{% unless m.type == "video" %}
+        {%- assign m_title = m.title[lang] | default: m.title.en | default: m.title %}
+        {%- assign m_outlet = m.outlet[lang] | default: m.outlet.en | default: m.outlet %}
+        {%- assign m_summary = m.summary[lang] | default: m.summary.en | default: m.summary %}
+        <li class="entry">
+          <div class="entry-year">{{ m.year }}</div>
+          <div>
+            <p class="entry-title">{% if m.url and m.url != "" %}<a href="{{ m.url }}" target="_blank" rel="noopener">{{ m_title | escape }}</a>{% else %}{{ m_title | escape }}{% endif %}</p>
+            <p class="entry-meta">{{ m_outlet | escape }}{% if m_summary and m_summary != "" %} | {{ m_summary | escape }}{% endif %}</p>
+          </div>
+        </li>
+        {%- endunless %}{% endfor %}
+      </ul>
+    </div>
+  </section>

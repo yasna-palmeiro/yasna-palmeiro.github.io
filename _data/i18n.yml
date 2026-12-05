@@ -1,0 +1,220 @@
+# ==============================================================
+#  INTERFACE TEXT in English (en) and Spanish (es)
+#  Menu, headings, buttons, filters and page titles.
+#  Keep the same keys in both languages.
+#  To translate a new talk format, add  format.<Name>: <text>  to both.
+# ==============================================================
+
+en:
+  lang.name: English
+  skip: Skip to content
+  nav.home: home
+  nav.research: research
+  nav.publications: publications
+  nav.talks: talks
+  nav.media: media & writing
+  nav.press: press
+  nav.about: about
+  cta.publications: Publications
+  cta.research: Research
+  cta.contact: Get in touch
+  cta.cv: Download CV (PDF)
+  cta.orcid: ORCID
+  sec.positions: Current positions
+  sec.working: What I am working on
+  sec.selectedPubs: Selected publications
+  sec.recentTalks: Recent talks
+  sec.research: Research
+  sec.currentProjects: Current projects
+  sec.pastProjects: Previous projects and consultancies
+  sec.publications: Publications
+  sec.talks: Talks
+  sec.watch: Watch
+  sec.writing: Writing for wider audiences
+  sec.press: Press
+  h2.press: Press appearances
+  lede.press: Interviews, news coverage and opinion columns on climate change and health, mostly in Spanish and across Latin American, Spanish and international outlets.
+  filter.pressWritten: Interviews and coverage
+  filter.broadcast: Television, radio and video
+  filter.opinion: Opinion columns
+  search.press: Search press
+  count.press: '{n} of {m} appearances'
+  empty.press: No appearances match that filter.
+  sec.about: About
+  sec.education: Education
+  sec.awards: Awards and grants
+  sec.teaching: Teaching
+  sec.supervision: Supervision
+  sec.peerReview: Peer review
+  sec.memberships: Memberships
+  sec.languages: Languages
+  h2.research: What I work on
+  lede.research: My research asks how a changing climate is already shaping population health, and what health systems and governments can do about it — with methods and evidence that hold up in the places where decisions are made.
+  h2.publications: Peer-reviewed articles, chapters, reports and briefs
+  lede.publications: Filter by type or search by title, journal or co-author. Bold names mark my own authorship; corresponding authorship is noted where it applies.
+  h2.talks: Invited talks, keynotes and conference presentations
+  lede.talks: Lectures, seminars, congress presentations and workshops delivered in Spanish, English and Portuguese across Latin America, Europe and North America. Links open recordings or programmes where these are public.
+  h2.watch: Recorded talks and panels
+  h2.about: Background
+  link.allProjects: All projects and research areas
+  link.fullPubs: Full list of publications
+  link.allTalks: All talks and presentations
+  filter.all: All
+  filter.articles: Journal articles
+  filter.chapters: Book chapters
+  filter.books: Books
+  filter.reports: Reports
+  filter.briefs: Policy briefs
+  filter.invited: Invited and keynote
+  filter.conferences: Conferences
+  search.publications: Search publications
+  search.talks: Search talks
+  count.publications: '{n} of {m} outputs'
+  count.talks: '{n} of {m} presentations'
+  empty.publications: No outputs match that filter.
+  empty.talks: No presentations match that filter.
+  meta.corresponding: corresponding author
+  portrait.note: Add a photograph at assets/img/portrait.jpg
+  footer.tagline: Yasna Palmeiro Silva — climate change and population health.
+  type.article: Journal article
+  type.chapter: Book chapter
+  type.book: Book
+  type.report: Report
+  type.brief: Policy brief
+  format.Keynote: Keynote
+  format.Talk: Talk
+  format.Lecture: Lecture
+  format.Poster: Poster
+  format.Oral presentation: Oral presentation
+  format.Workshop: Workshop
+  format.Webinar: Webinar
+  format.Seminar: Seminar
+  format.Panel: Panel
+  format.Launch: Report launch
+  format.Commentary: Commentary
+  format.Session chair: Session chair
+  format.Pre-congress short course: Pre-congress short course
+  format.Oral presentation · Second prize: Oral presentation — second prize
+  lang.label: Language
+  nav.label: Main
+  page.home.title: Yasna Palmeiro Silva — climate change and population health
+  page.home.desc: Global health researcher working on climate change, extreme heat and population health in Latin America and worldwide.
+  page.research.title: Research — Yasna Palmeiro Silva
+  page.research.desc: Research areas and projects on extreme heat, climate and health indicators, and climate-resilient health systems.
+  page.publications.title: Publications — Yasna Palmeiro Silva
+  page.publications.desc: Peer-reviewed articles, book chapters, reports and policy briefs on climate change and health.
+  page.talks.title: Talks — Yasna Palmeiro Silva
+  page.talks.desc: Invited talks, keynotes and conference presentations on climate change and health.
+  page.media.title: Media and writing — Yasna Palmeiro Silva
+  page.media.desc: Recorded talks, panels, press articles and public-facing writing on climate change and health.
+  page.press.title: Press — Yasna Palmeiro Silva
+  page.press.desc: Interviews, news coverage and opinion columns on climate change and health.
+  page.about.title: About — Yasna Palmeiro Silva
+  page.about.desc: Education, awards, grants, teaching, supervision and professional memberships.
+
+es:
+  lang.name: Español
+  skip: Ir al contenido
+  nav.home: inicio
+  nav.research: investigación
+  nav.publications: publicaciones
+  nav.talks: charlas
+  nav.media: medios y divulgación
+  nav.press: prensa
+  nav.about: sobre mí
+  cta.publications: Publicaciones
+  cta.research: Investigación
+  cta.contact: Escríbeme
+  cta.cv: Descargar CV (PDF)
+  cta.orcid: ORCID
+  sec.positions: Cargos actuales
+  sec.working: En lo que estoy trabajando
+  sec.selectedPubs: Publicaciones destacadas
+  sec.recentTalks: Charlas recientes
+  sec.research: Investigación
+  sec.currentProjects: Proyectos en curso
+  sec.pastProjects: Proyectos y consultorías anteriores
+  sec.publications: Publicaciones
+  sec.talks: Charlas
+  sec.watch: Ver
+  sec.writing: Divulgación y prensa
+  sec.press: Prensa
+  h2.press: Apariciones en prensa
+  lede.press: Entrevistas, coberturas de prensa y columnas de opinión sobre cambio climático y salud, principalmente en español y en medios latinoamericanos, españoles e internacionales.
+  filter.pressWritten: Entrevistas y coberturas
+  filter.broadcast: Televisión, radio y video
+  filter.opinion: Columnas de opinión
+  search.press: Buscar en prensa
+  count.press: '{n} de {m} apariciones'
+  empty.press: Ninguna aparición con ese filtro.
+  sec.about: Sobre mí
+  sec.education: Formación
+  sec.awards: Premios y financiamiento
+  sec.teaching: Docencia
+  sec.supervision: Supervisión
+  sec.peerReview: Revisión por pares
+  sec.memberships: Membresías
+  sec.languages: Idiomas
+  h2.research: En qué trabajo
+  lede.research: Mi investigación pregunta cómo el cambio climático ya está moldeando la salud de las poblaciones, y qué pueden hacer los sistemas de salud y los gobiernos al respecto, con métodos y evidencia que resistan el escrutinio en los lugares donde se toman las decisiones.
+  h2.publications: Artículos revisados por pares, capítulos, informes y policy briefs
+  lede.publications: Filtra por tipo o busca por título, revista o coautoría. Los nombres en negrita marcan mi autoría; la autoría de correspondencia se indica cuando corresponde.
+  h2.talks: Charlas invitadas, conferencias magistrales y presentaciones en congresos
+  lede.talks: Clases, seminarios, presentaciones en congresos y talleres impartidos en español, inglés y portugués en América Latina, Europa y Norteamérica. Los enlaces abren grabaciones o programas cuando son públicos.
+  h2.watch: Charlas y paneles grabados
+  h2.about: Trayectoria
+  link.allProjects: Todos los proyectos y líneas de investigación
+  link.fullPubs: Listado completo de publicaciones
+  link.allTalks: Todas las charlas y presentaciones
+  filter.all: Todo
+  filter.articles: Artículos
+  filter.chapters: Capítulos de libro
+  filter.books: Libros
+  filter.reports: Informes
+  filter.briefs: Policy briefs
+  filter.invited: Invitadas y magistrales
+  filter.conferences: Congresos
+  search.publications: Buscar publicaciones
+  search.talks: Buscar charlas
+  count.publications: '{n} de {m} productos'
+  count.talks: '{n} de {m} presentaciones'
+  empty.publications: Ningún resultado con ese filtro.
+  empty.talks: Ninguna presentación con ese filtro.
+  meta.corresponding: autora de correspondencia
+  portrait.note: Añade una fotografía en assets/img/portrait.jpg
+  footer.tagline: Yasna Palmeiro Silva — cambio climático y salud poblacional.
+  type.article: Artículo
+  type.chapter: Capítulo de libro
+  type.book: Libro
+  type.report: Informe
+  type.brief: Policy brief
+  format.Keynote: Conferencia magistral
+  format.Talk: Charla
+  format.Lecture: Clase
+  format.Poster: Póster
+  format.Oral presentation: Presentación oral
+  format.Workshop: Taller
+  format.Webinar: Webinar
+  format.Seminar: Seminario
+  format.Panel: Panel
+  format.Launch: Lanzamiento de informe
+  format.Commentary: Comentarista
+  format.Session chair: Moderación de sesión
+  format.Pre-congress short course: Curso precongreso
+  format.Oral presentation · Second prize: Presentación oral — segundo lugar
+  lang.label: Idioma
+  nav.label: Principal
+  page.home.title: Yasna Palmeiro Silva — cambio climático y salud poblacional
+  page.home.desc: Investigadora en salud global que trabaja en cambio climático, calor extremo y salud poblacional en América Latina y el mundo.
+  page.research.title: Investigación — Yasna Palmeiro Silva
+  page.research.desc: Líneas de investigación y proyectos sobre calor extremo, indicadores de clima y salud, y sistemas de salud resilientes al clima.
+  page.publications.title: Publicaciones — Yasna Palmeiro Silva
+  page.publications.desc: Artículos revisados por pares, capítulos de libro, informes y policy briefs sobre cambio climático y salud.
+  page.talks.title: Charlas — Yasna Palmeiro Silva
+  page.talks.desc: Charlas invitadas, conferencias magistrales y presentaciones en congresos sobre cambio climático y salud.
+  page.media.title: Medios y divulgación — Yasna Palmeiro Silva
+  page.media.desc: Charlas y paneles grabados, artículos de prensa y divulgación sobre cambio climático y salud.
+  page.press.title: Prensa — Yasna Palmeiro Silva
+  page.press.desc: Entrevistas, coberturas de prensa y columnas de opinión sobre cambio climático y salud.
+  page.about.title: Sobre mí — Yasna Palmeiro Silva
+  page.about.desc: Formación, premios, financiamiento, docencia, supervisión y membresías profesionales.
